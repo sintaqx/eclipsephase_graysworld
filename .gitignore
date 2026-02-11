@@ -39,4 +39,4 @@ session_logs/
 # Player-visible exports (keep GM docs private)
 # Uncomment if you want to exclude these:
 # player_handouts/
-
+*.pdf
