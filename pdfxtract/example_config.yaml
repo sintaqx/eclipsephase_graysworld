@@ -1,0 +1,61 @@
+# Example Layout Configuration File
+# This file allows you to fine-tune column detection parameters per page
+
+# Default configuration applied to all pages unless overridden
+default:
+  min_gap: 4              # Minimum space to consider a column gap
+  column_tolerance: 5      # How much columns can shift and still match
+  footer_detection: true   # Whether to detect and exclude footers
+  layout_type: "auto"      # "auto", "toc", "normal", "single"
+  gutter: 0               # Minimum gutter width between columns (added to min_gap)
+  # force_column_count: null  # Force specific number of columns (1, 2, or 3)
+  # custom_column_positions: null  # Manually specify: [[start1, end1], [start2, end2], ...]
+  # use_percentage: false  # Use percentage-based column detection
+  # column_percentages: null  # Column widths as percentages (e.g., [33.3, 33.3, 33.4] for 3 equal columns)
+
+# Page-specific configurations (0-indexed page numbers)
+pages:
+  # Table of Contents pages (example: pages 0-5)
+  0:
+    min_gap: 15
+    column_tolerance: 8
+    layout_type: "toc"
+  
+  1:
+    min_gap: 15
+    column_tolerance: 8
+    layout_type: "toc"
+
+  4:
+    use_percentage: true
+    column_percentages: [33,33,33]
+    gutter: 12
+  
+  # Example: Force 2 columns for a specific page
+  # 10:
+  #   force_column_count: 2
+  #   min_gap: 12
+  
+  # Example: Manually specify column positions
+  # 20:
+  #   custom_column_positions: [[0, 40], [50, 90], [100, 140]]
+  #   force_column_count: 3
+  
+  # Example: Use percentage-based columns (e.g., 3 equal columns with 2-character gutter)
+  # 25:
+  #   use_percentage: true
+  #   column_percentages: [33.3, 33.3, 33.4]
+  #   gutter: 2
+  
+  # Example: Two-column layout with custom percentages and gutter
+  # 30:
+  #   use_percentage: true
+  #   column_percentages: [45, 55]  # First column 45%, second 55%
+  #   gutter: 3
+  
+  # Example: Use percentage-based columns (e.g., 3 equal columns with 2-character gutter)
+  # 25:
+  #   use_percentage: true
+  #   column_percentages: [33.3, 33.3, 33.4]
+  #   gutter: 2
+

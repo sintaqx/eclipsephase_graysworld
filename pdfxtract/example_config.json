@@ -1,0 +1,29 @@
+{
+  "default": {
+    "min_gap": 10,
+    "column_tolerance": 5,
+    "footer_detection": true,
+    "layout_type": "auto",
+    "gutter": 0
+  },
+  "pages": {
+    "0": {
+      "min_gap": 15,
+      "column_tolerance": 8,
+      "layout_type": "toc",
+      "gutter": 0
+    },
+    "1": {
+      "min_gap": 15,
+      "column_tolerance": 8,
+      "layout_type": "toc",
+      "gutter": 0
+    },
+    "25": {
+      "use_percentage": true,
+      "column_percentages": [33.3, 33.3, 33.4],
+      "gutter": 2
+    }
+  }
+}
+

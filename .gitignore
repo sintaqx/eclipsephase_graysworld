@@ -1,0 +1,42 @@
+# Eclipse Phase Campaign - Git Ignore
+# ====================================
+
+# Environment and secrets
+.env
+*.env.local
+*.env.*.local
+secrets.yaml
+secrets.yml
+*secrets*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Session logs (may contain spoilers)
+session_logs/
+
+# Temporary files
+*.tmp
+*.bak
+~*
+
+# Player-visible exports (keep GM docs private)
+# Uncomment if you want to exclude these:
+# player_handouts/
+

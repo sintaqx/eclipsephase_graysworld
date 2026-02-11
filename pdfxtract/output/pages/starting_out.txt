@@ -1,0 +1,360 @@
+STARTING
+
+
+
+OUT
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+18¹
+
+In Eclipse Phase, you play a secret agent protecting the scattered
+remnants of transhumanity from threats that could wipe it out
+once and for all. You are transhuman. You are genetically modified,
+
+physically and mentally augmented, and functionally immortal.
+Your mind can be digitally backed up, like a save point. If you
+die, you can be brought back, your ego  —  both consciousness and
+memories  —  physically restored. You may also copy your mind
+and download into a body of your choice. This new body  —  your
+morph  —  can be biological, a synthetic robotic shell, or a digital info-
+morph. Your body is essentially gear that you customize according
+to your mission and requirements.
+Eclipse Phase takes place in a future of exponentially accelerating
+technological progress. Developments in the key fields of artificial
+intelligence, neuroscience, genetic engineering, nanotechnology,
+and information science have converged into an impressive feed-
+back loop. Bodies and minds are shaped and augmented. AIs and
+animals are uplifted to human levels of sapience. Everything and
+everyone is laden with sensors, networked, and online. Your mind
+can communicate with every electronic device around it. Almost
+anything can be 3D-printed from constituent atoms with a nano-
+fabber and blueprints. Technology allows people to live happier,
+healthier lives, emancipated from need.
+Such advances also have their downsides. The wonders of the
+future are not yet evenly distributed  —  the immortal rich continue to
+concentrate their wealth and power while others struggle to survive.
+Surveillance is omnipresent, and the means exist to hack people’s
+minds and memories, copy them entirely, and/or commit them to
+virtual slavery. Many technological advances are super-empowering,
+putting the means for mass devastation in everyone’s hands. Efforts
+to restrict such tools are doomed to fail; only our own maturity as a
+species can save us.
+Exemplifying these dangers, Eclipse Phase takes place ten years
+after transhumanity has lost a war with a group of super-intelli-
+gent, self-improving AIs. 95% of the population was lost during
+this apocalyptic conflict, many of them forcibly uploaded by the
+TITAN machine gods before they disappeared. Thousands more
+were corrupted and transformed by an alien exsurgent virus. The
+Earth is ruined and off-limits, overrun by machines and monsters.
+The survivors evacuated the planet and spread throughout the Solar
+System, expanding our off-world colonies out of desperation and
+necessity. Many escaped only as infugees, with nothing but their
+bodiless minds.
+The nations and super-powers of the old world are gone, decapi-
+tated and dismantled. New political blocs and factions have formed,
+loosely divided between the inner and outer systems. The capitalist
+economies of the inner system  —  Luna, Mars, and Venus  —  continue
+to enforce scarcity and intellectual property. They are dominated by
+the Planetary Consortium, a hypercorp-led entity that prioritizes
+business interests and that has declared Mars the new homeworld
+of transhumanity. Their habitats are identified by the influence of
+media and memetic conflict on civil discourse, the legalities and
+security restrictions that keep their populations safe, a lingering
+distrust of AIs and uplifts, and sharp class divisions. While socialites
+and hyper-elites play and prosper, many infugees have resorted to
+selling their labor as indentured servants to afford cheap, mass-pro-
+duced synthetic bodies  —  the clanking masses.
+What is Eclipse Phase?
+
+
+The outer system is the stronghold of the Autonomist Alliance,
+a mutual-aid network of anarchists and techno-socialists. In these
+communalist territories, currency is obsolete and unrestricted nano-
+
+fabrication means that everyone has the necessities and tools they
+need. People create rather than consume. Reputation, not wealth,
+mediates the exchange of information and services. Many habitats
+operate without government, laws, or police, relying instead on
+voluntary and cooperative structures, real-time online referendums,
+and collective militias. The outer system is a patchwork of political,
+economic, and social experimentation.
+Intersticed among these major factions, other transhuman clades
+build their own societies. Criminal cartels feed black markets,
+radical scientists work to democratize science, aesthete mercenaries
+offer their services, pirates prey on the unwary, and isolationists
+filter their communities from outside influences. Even bioconserva-
+tives  —  distrustful of transhuman technologies  —  thrive on, fearing
+for our species’ future.
+The war with the TITAN AIs scarred more than Earth. Zones on
+Luna, Mars, and Saturn’s moon Iapetus remain under machine
+influence. Of greater impact, however, are the mysterious pandora
+gates discovered around the system. These wormhole gates open to
+extrasolar systems  —  thousands of exoplanets and alien mysteries.
+Intrepid gatecrashers explore these new horizons, colonizing
+worlds and uncovering the remnants of extinct civilizations. While
+no living sapient species has been found beyond the gates, trans-
+humanity has had its first encounters with alien life within our
+own Solar System. A star-faring species known as the Factors visits
+regularly, though the true nature and intentions of these laconic
+ameboid merchants remains unknown.
+Ultimately, Eclipse Phase is a game of transhuman survival. Aside
+from the threat that the TITANs will return, we face existential
+risks —  x-risks  —  that endanger our future as a species. These
+include weapons of mass destruction, artifacts from beyond the
+Pandora gates, salvaged TITAN technology, exsurgent infection
+breakouts, alien threats, stellar phenomena, and the dangers we
+pose to ourselves. Our species is in a deteriorating orbit around the
+black hole of extinction. Will our conflicts steer us into the event
+horizon, or will we evolve and cooperate to escape the gravity well
+and reach new frontiers? Will we be recognizable when we get there?
+Eclipse Phase is an exploration of uncertain futures. This is more
+than a tabletop roleplaying game, it’s a detailed science fiction
+setting that thoroughly investigates issues that affect our future as a
+species. The crux of Eclipse Phase emphasizes the nature of transhu-
+manity as it transforms itself, mentally and physically, on the edge
+of becoming something posthuman. This is a setting that speaks to
+the immense dangers that technology offers us  —  but that balances
+this outlook by considering how science can be used to improve
+ourselves, enhance cooperation, counteract these risks, and prosper.
+There is danger  —  but also hope.
+A NOTE ON TERMINOLOGY, SEX, AND GENDER
+Sexual biology is ephemeral in Eclipse Phase. Sex is elective
+and subject to change; almost everyone has the opportu-
+nity to switch bodies. A character’s gender identity may
+not always match their physical sexual characteristics (or
+lack thereof). Gender identity itself is often fluid. To reflect
+this, we apply the “singular they” rule, meaning that we
+
+
+NEW TO ROLEPLAYING?
+If you are new to roleplaying games, you will find everything you
+need to know about how to play them here:
+STARTING OUT
+http://eclipsephase.com/roleplaying
+
+STARTING PLAYERS
+This chapter provides a summary overview of the game; we recom-
+mend that everyone start by giving the rest of it a brief review.
+If you're new to the game and eager to start playing, we recom-
+mend choosing one of the 16 sample characters ▶82 to start out.
+These characters are divided into 4 teams of 4, so we recommend
+you and your friends choose from the same team. If you have more
+than 4 players, choose your extras from other teams. All of the
+teams work for Firewall-based games, with one team optimized for
+the inner Solar System and one team designed for the outer system.
+One of the teams is also made specifically for gatecrashing, and one
+for criminal-oriented scenarios.
+If you prefer to jump right into making your own characters,
+proceed to Making Characters ▶36.
+If you'd prefer to get a grasp on the rules first, start with Game
+Mechanics ▶30. For more detail, move on to Action & Combat ▶202
+and Transhuman Tech ▶286. If you plan to play a hacker, check out
+The Mesh ▶240. If you have a psychic async in mind, take a look
+at Psi ▶272.
+If you're more interested in the setting, there's plenty to read,
+starting with the history, The Mesh ▶240.
+
+STARTING GAMEMASTERS
+As a gamemaster (GM), you will need to be familiar with the general
+content of this book. We recommend starting out with the setting,
+beginning with How It Came to Be ▶98. After that, pop on over to
+Threats & X-Risks ▶368 for the juicy, behind-the-scenes stuff.
+Once you've acquainted yourself with our universe, you'll need to
+learn the rules, starting with Game Mechanics ▶30. You will probably
+want to have a grasp on the basics of skills ▶48, combat ▶202, the
+mesh ▶240, and resleeving ▶288. You should also be familiar with
+how players acquire gear ▶312 and morphs ▶290. The rest you can
+pick up as you need.
+Finally, peruse our Eclipse Phase-specific gamemastering advice
+in Running the Game ▶354.
+
+A NOTE ON POLITICS
+Eclipse Phase delves into numerous political themes; in fact, we
+start with the premise that everything is political. Like all authors,
+we write from the perspective of our personal biases. Our specific
+lens is radical, liberatory, inclusive, and antifascist. If you support
+bigotry or authoritarianism in any form, Eclipse Phase is not the
+game for you.
+
+
+use “they” as the default pronoun for individuals. When
+referring to specific characters with an established gender,
+however, we use the pronoun appropriate to their current
+gender identity, regardless of the sex of the morph they
+happen to be in.
+
+What is Eclipse Phase? • New to Roleplaying?–A Note on Politics
+¾19
+
+
+CORE CONCEPTS
+
+
+Eclipse Phase is a hostile world to the unwary and a paradise to the
+cunning. Threats lurk invisible, factions hang on the edge of war, and
+transhuman nature itself is molded to purpose. Below are the core
+STARTING OUT
+concepts any denizen of Eclipse Phase must master in order to survive.
+
+TRANSHUMANISM
+Humanity is outdated. People are no longer defined by their limita-
+tions. Transhumans adapt to the scorching corona of the sun, where
+ships turn to plasma. They thrive in the dark frozen wastes of the
+Kuiper Belt in absolute isolation. Where humans suffer from aging
+and disease and are confined to limited environments, transhumans
+pursue longevity and adaptation.
+
+human enhancement. In Eclipse Phase, transhumanity is how people
+rebuild the galaxy. You can play an augmented vid star or a robotic
+insect, and neither would stand out on a public boulevard. You can
+also choose no body at all and exist as a purely digital entity. Many
+denizens of Eclipse Phase have absolute body autonomy, within
+the limits of their creativity and resources. Because of the ease of
+radical body enhancement, the average Eclipse Phase character has
+a strength and intelligence comparable to the most exceptional
+humans from history.
+
+as Homo sapiens. AIs and uplifted animals with human-equiva-
+lent capabilities and intelligence are part of transhumanity. Like
+humans, uplifts and infolife select and alter their bodies, engage in
+commerce across the Solar System, take VR vacations, and expand
+the transhuman experience.
+
+AIs AND UPLIFTS
+The genetics hypercorp Somatek famously ran batches of ten
+thousand semi-sapient octopus fingerlings through a gauntlet of
+rigorous intelligence tests. Failures were immediately destroyed.
+The remaining were churned into genetic stock for the next
+generation. A decade later, their final “product” was released  —  an
+octopus as cognizant as any transhuman; an uplift. Somatek and
+companies like it raised and killed millions. This is the story of
+almost all uplifted species. They are fully sapient, but their DNA is
+trademarked, copy-protected, and hypercorp branded. Their history
+is one of calculated eugenics.
+
+digital intelligences. Unlike artificial limited intelligences (ALIs),
+which have a human-like interface in front of a limited, task-specific
+program, AGIs are sapient and equivalent to other transhuman
+minds. AGIs, like uplifts, are the products of human research and
+development teams. Some are offshoots of academic research, a few
+are from military think tanks, while the majority were developed by
+private studios for their own purposes.
+
+corps and political bodies see them as property. Some govern-
+ments view them as abominations, abuse of technology manifest,
+TABLE TALK
+All characters are assumed to be mesh-connected. This permits them to talk to one another, share first-person video, sensor data,
+and other information even when separated. But use caution! Infosec-savvy enemies can monitor these discussions or even alter
+messages between characters.
+20¹
+
+and a threat to human survival. The fight for mercurials is the fight
+for transhumanity and blood is spilled on both sides to define
+their place in society.
+
+DEFEATING DEATH
+
+In Eclipse Phase, your mind can be digitally copied, stored, and
+altered like software. Almost everyone uploads their mind to a
+secure storage service, as well as to a tiny device implanted at the
+base of the skull called a cortical stack. If you are killed, you can
+be restored from these backups. Only if all copies of yourself are
+destroyed will you be dead forever.
+Backing up brings its own set of challenges. When your mind
+is recovered, it includes your memories up to the last moment of
+backing up. If you died horribly, that final experience is recorded in
+In the 21st century, transhumanism was a movement focused on             your cortical stack. Characters surviving traumatic experiences may
+opt to destroy their most recent backup and instead restore an older
+copy, losing weeks or months of experiences and memories (called
+lack), rather than deal with the psychological harm they’d suffered.
+Copies can also be stolen. You may live your life not knowing a copy
+of yourself has been resleeved on the far side of the Solar System to be
+tortured for information or sold into slavery. Fork-nappers and “soul
+traders” are the lowest of the low, profiting off of transhuman suffering.
+
+RESLEEVING
+Transhumanity also incorporates those who were not decanted              Digitized minds can also be downloaded. If your current body
+becomes damaged, obsolete, or inconvenient, you can sleeve into a
+new one. You can transfer consciousness with the right equipment and
+less than an hour’s time. Your new form could be an Olympic runner, a
+robotic shell, a digital presence, or even an orbiting shuttle. Members
+of high-risk professions, such as criminals or Firewall sentinels, can be
+killed multiple times on a mission only to be brought back and sent
+into the field again and again. Your body is called a sleeve or a morph,
+and the process of changing morphs is resleeving. Morphs can be
+biological with organic brains (biomorphs), biological with synthetic
+brains (pods), robotic (synthmorphs), or purely digital (infomorph).
+
+EGO MANIPULATION
+Morphs are temporary; your mind is what defines who you are. Your
+ego is your skills, memories, and personality.
+Multiple copies of your ego (called forks) can operate simulta-
+neously and independently, each fork effectively its own person.
+Forks can be electronically transferred across the Solar System at
+Artificial general intelligences (AGIs) are fully self-aware, creative   the speed of light; uploading at a facility on Mars to be resleeved on
+Ceres and back again by dinner. Forks can also be passively stored
+for later use, brought online only if certain criteria are met.
+You also have the opportunity to directly manipulate your ego.
+With psychosurgery, you can alter your behavioral traits, remove
+memories to ease previous traumas, prune forks to fulfill specialized
+roles, and merge forks back into your primary persona.
+
+Uplifts and AGIs are collectively called mercurials. Many hyper-         THE MESH
+Nearly every object is wireless and computerized. Each of these
+devices links to its neighbors to join the local network, sharing
+
+
+
+
+Core Concepts • Transhumanism–The Mesh

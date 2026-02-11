@@ -1,0 +1,80 @@
+# Eclipse Phase Campaign Configuration
+# =====================================
+
+# Campaign Information
+campaign:
+  name: "The Grey World"
+  system: "Eclipse Phase 2nd Edition"
+  status: "development"  # development, active, completed, hiatus
+
+# Planet Details
+planet:
+  name: "Gray's World"
+  colony_designation: ""  # Original Consortium name (before the disaster)
+  survivor_name: "Gray's World"  # What the locals call it now
+
+# Key NPCs
+npcs:
+  researcher:
+    name: "Dr. Yusuf Qadir"
+    status: "alive"
+    location: "hidden lab"
+  saboteur:
+    birth_name: "Thomas Hale"
+    alias: "Silas the Quiet"
+    status: "alive"
+    location: "Luddite faction advisor"
+
+# Locations
+locations:
+  open_cities:
+    - name: ""  # TBD
+      status: "abandoned"
+      notes: "Primary scavenging target"
+    - name: ""  # TBD
+      status: "abandoned"
+      notes: "Secondary scavenging target"
+  dome_cities:
+    - name: ""  # TBD
+      faction: "Steam Barons"
+      notes: "Primary settlement, steam-powered"
+    - name: ""  # TBD
+      faction: ""  # TBD
+      notes: "Connected by rail"
+    - name: ""  # TBD
+      faction: ""  # TBD
+      notes: "Connected by rail"
+  bunker:
+    name: "The Bunker"
+    faction: "Research Enclave"
+    notes: "Fusion-powered, deep underground"
+
+# WorldAnvil Integration
+worldanvil:
+  enabled: false  # Set to true when API is configured
+  world_name: ""
+  auto_sync: false
+  
+  # Article templates to use
+  templates:
+    npc: "character"
+    location: "location"
+    faction: "organization"
+    item: "item"
+
+# Session Tracking
+sessions:
+  current: 0
+  log_directory: "./session_logs"
+
+# GM Notes
+gm_notes:
+  revelation_tracking:
+    tech_degrades: false
+    nanokinesis_exists: false
+    quarantine_is_lethal: false
+    pcs_are_contaminated: false
+    researcher_is_innocent: false
+    saboteur_identity: false
+    extraction_requires_death: false
+
